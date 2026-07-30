@@ -1,0 +1,17 @@
+{
+  "servers": {
+    "graphacademy": {
+      "type": "http",
+      "url": "https://mcp.graphacademy.neo4j.com/mcp"
+    },
+    "jockey": {
+      "type": "http",
+      "url": "https://mcp.twelvelabs.io/jockey/mcp"
+    },
+    "aura-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["mcp-remote", "https://a572859b.mcp-instances.neo4j.io"]
+    }
+  }
+}
